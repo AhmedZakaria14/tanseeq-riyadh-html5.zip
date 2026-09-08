@@ -1,0 +1,21 @@
+{
+  "name": "تنسيق حفلات الرياض",
+  "short_name": "تنسيق الحفلات",
+  "description": "تأجير معدات الحفلات والمناسبات - خيام، كراسي، تجهيزات مؤتمرات",
+  "icons": [
+    {
+      "src": "https://horizons-cdn.hostinger.com/e3a1f475-6ac9-4cf4-8904-336e3d99d9d9/439d52b8e2a85837e1acea45ad4ca125.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://horizons-cdn.hostinger.com/e3a1f475-6ac9-4cf4-8904-336e3d99d9d9/439d52b8e2a85837e1acea45ad4ca125.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#D4AF37",
+  "background_color": "#ffffff"
+}
