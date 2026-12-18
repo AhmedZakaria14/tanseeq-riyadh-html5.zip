@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://vipeventsriyadh.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://vipeventsriyadh.com/</loc></url>
+  <url><loc>https://vipeventsriyadh.com/services</loc></url>
+  <url><loc>https://vipeventsriyadh.com/gallery</loc></url>
+  <url><loc>https://vipeventsriyadh.com/about</loc></url>
+  <url><loc>https://vipeventsriyadh.com/blog</loc></url>
+  <url><loc>https://vipeventsriyadh.com/services/chairs</loc></url>
+  <url><loc>https://vipeventsriyadh.com/services/tents</loc></url>
+  <url><loc>https://vipeventsriyadh.com/services/furniture</loc></url>
+  <url><loc>https://vipeventsriyadh.com/services/equipment</loc></url>
+  <url><loc>https://vipeventsriyadh.com/booking</loc></url>
+  <url><loc>https://vipeventsriyadh.com/contact</loc></url>
+  <url><loc>https://vipeventsriyadh.com/faq</loc></url>
 </urlset>
-

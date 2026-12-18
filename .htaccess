@@ -1,6 +1,17 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+  RewriteRule ^services/?$ seo-route-services.html [L]
+  RewriteRule ^gallery/?$ seo-route-gallery.html [L]
+  RewriteRule ^about/?$ seo-route-about.html [L]
+  RewriteRule ^blog/?$ seo-route-blog.html [L]
+  RewriteRule ^services/chairs/?$ seo-route-services-chairs.html [L]
+  RewriteRule ^services/tents/?$ seo-route-services-tents.html [L]
+  RewriteRule ^services/furniture/?$ seo-route-services-furniture.html [L]
+  RewriteRule ^services/equipment/?$ seo-route-services-equipment.html [L]
+  RewriteRule ^booking/?$ seo-route-booking.html [L]
+  RewriteRule ^contact/?$ seo-route-contact.html [L]
+  RewriteRule ^faq/?$ seo-route-faq.html [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^ index.html [L]
